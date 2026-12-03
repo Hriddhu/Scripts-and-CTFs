@@ -1,3 +1,12 @@
 #!/bin/bash
 
-read
+var="nef892na9s1p9asn2aJs71nIsm"
+
+for i in {1..40}; do 
+  var=$(echo "$var" | base64)
+
+  if [ "$i" -eq 35 ]; then
+    echo "$var" | wc -c 
+  fi 
+done 
+
